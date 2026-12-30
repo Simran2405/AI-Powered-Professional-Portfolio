@@ -242,9 +242,9 @@ Responses depend on the information available in the supplied resume.
 
 ## 👨‍💻 Author
 
-**Sanidhya Pawar**
+**Simran Choure**
 
-M.Tech | Information Technology
+M.Tech | Computer Science and Technology
 
 Interested in Artificial Intelligence, Machine Learning, Generative AI, and building practical AI-powered applications.
 
